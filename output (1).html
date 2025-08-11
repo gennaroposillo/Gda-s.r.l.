@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GDA s.r.l. — Trasporti e Logistica</title>
+  <meta name="description" content="GDA s.r.l. - Servizi di autotrasporto nazionale e internazionale, logistica e consegne puntuali." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Tailwind via CDN per prototipo -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = {theme:{extend:{colors:{gda:'#0f4c81','#1f6fbf']}}}}</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="" crossorigin="anonymous">
+  <style>
+    body{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial}
+    .hero-bg{background:linear-gradient(120deg,rgba(15,76,129,0.9),rgba(31,111,191,0.9)), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=60') center/cover no-repeat}
+    /* Simple card shadow */
+    .card{box-shadow:0 6px 18px rgba(15,23,42,0.08)}
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Nav -->
+  <header class="bg-white sticky top-0 z-40 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="#" class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-gradient-to-br from-blue-700 to-blue-400 text-white flex items-center justify-center rounded-lg font-bold">GDA</div>
+          <div>
+            <div class="text-sm font-semibold">GDA s.r.l.</div>
+            <div class="text-xs text-gray-500 -mt-0.5">Autotrasporti e Logistica</div>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#servizi" class="hover:text-blue-700">Servizi</a>
+          <a href="#flotta" class="hover:text-blue-700">Flotta</a>
+          <a href="#contatti" class="hover:text-blue-700">Contatti</a>
+          <a href="#" class="px-4 py-2 bg-blue-600 text-white rounded-md shadow-sm hover:opacity-95">Richiedi un preventivo</a>
+        </nav>
+        <button id="nav-toggle" class="md:hidden p-2 rounded-md focus:outline-none">
+          <i class="fa fa-bars text-lg"></i>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="md:hidden hidden px-4 pb-4">
+      <a class="block py-2" href="#servizi">Servizi</a>
+      <a class="block py-2" href="#flotta">Flotta</a>
+      <a class="block py-2" href="#contatti">Contatti</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-bg text-white">
+    <div class="max-w-7xl mx-auto px-4 py-20 sm:py-32">
+      <div class="max-w-3xl">
+        <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Trasporti affidabili, consegne puntuali</h1>
+        <p class="mt-4 text-lg text-blue-100">GDA s.r.l. offre servizi di autotrasporto nazionale e internazionale, logistica dedicata e soluzioni su misura per la tua azienda.</p>
+        <div class="mt-8 flex gap-3">
+          <a href="#contatti" class="px-5 py-3 bg-white text-blue-700 rounded-md font-semibold shadow">Contattaci</a>
+          <a href="#servizi" class="px-5 py-3 border border-white rounded-md text-white">I nostri servizi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servizi -->
+  <section id="servizi" class="max-w-7xl mx-auto px-4 py-16">
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-2xl font-bold">I nostri servizi</h2>
+        <p class="mt-3 text-gray-600">Dalla consegna espressa al trasporto pesante, offriamo soluzioni flessibili, monitoraggio in tempo reale e assistenza dedicata.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-4">
+          <li class="card p-4 rounded-lg bg-white">
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-truck-fast fa-2x text-blue-600"></i>
+              <div>
+                <div class="font-semibold">Trasporto espresso</div>
+                <div class="text-sm text-gray-500">Consegne urgenti e prioritá.</div>
+              </div>
+            </div>
+          </li>
+          <li class="card p-4 rounded-lg bg-white">
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-truck-moving fa-2x text-blue-600"></i>
+              <div>
+                <div class="font-semibold">Trasporto Nazionale</div>
+                <div class="text-sm text-gray-500">Rete capillare per tutta Italia.</div>
+              </div>
+            </div>
+          </li>
+          <li class="card p-4 rounded-lg bg-white">
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-globe fa-2x text-blue-600"></i>
+              <div>
+                <div class="font-semibold">Trasporto Internazionale</div>
+                <div class="text-sm text-gray-500">Rotte EU affidabili e conformi.</div>
+              </div>
+            </div>
+          </li>
+          <li class="card p-4 rounded-lg bg-white">
+            <div class="flex items-start gap-3">
+              <i class="fa-solid fa-warehouse fa-2x text-blue-600"></i>
+              <div>
+                <div class="font-semibold">Logistica e stoccaggio</div>
+                <div class="text-sm text-gray-500">Magazzini e gestione ordini.</div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <img class="rounded-lg shadow-lg" src="https://chatgpt.com/s/m_689a67f40de48191bb308b3f5e087f2e" alt="camion GDA" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Flotta -->
+  <section id="flotta" class="bg-white py-12">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-2xl font-bold">La nostra flotta</h2>
+      <p class="mt-2 text-gray-600">Mezzi moderni e manutenzione regolare per garantire sicurezza e puntualità.</p>
+      <div class="mt-6 grid sm:grid-cols-3 gap-4">
+        <div class="card p-4 rounded-lg bg-gray-50">
+          <div class="font-semibold">Trattori stradali</div>
+          <div class="text-sm text-gray-500 mt-2">Capacità elevata per grandi carichi.</div>
+        </div>
+        <div class="card p-4 rounded-lg bg-gray-50">
+          <div class="font-semibold">Rimorchi frigoriferi</div>
+          <div class="text-sm text-gray-500 mt-2">Trasporto a temperatura controllata.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonianze -->
+  <section class="max-w-7xl mx-auto px-4 py-12">
+    <h3 class="text-xl font-bold">Clienti soddisfatti</h3>
+    <div class="mt-4 grid sm:grid-cols-3 gap-4">
+      <div class="p-4 rounded-lg bg-white card">
+        <p class="text-sm text-gray-600">"Con GDA abbiamo ridotto i ritardi del 30%: affidabili e professionali."</p>
+        <div class="mt-3 text-sm font-semibold">— Azienda Alfa</div>
+      </div>
+      <div class="p-4 rounded-lg bg-white card">
+        <p class="text-sm text-gray-600">"Ottima comunicazione e monitoraggio delle spedizioni in tempo reale."</p>
+        <div class="mt-3 text-sm font-semibold">— Beta s.p.a.</div>
+      </div>
+      <div class="p-4 rounded-lg bg-white card">
+        <p class="text-sm text-gray-600">"Personale cortese e mezzi sempre puliti e curati."</p>
+        <div class="mt-3 text-sm font-semibold">— Gamma s.n.c.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contatti -->
+  <section id="contatti" class="bg-gradient-to-r from-slate-50 to-white py-12">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-8">
+      <div class="p-6 rounded-lg bg-white card">
+        <h4 class="text-lg font-bold">Contattaci</h4>
+       <p class="text-sm text-gray-600 mt-2">Telefono: <a href="tel:+393343833290" class="text-blue-600">+39 334 383 3290</a></p>
+<p class="text-sm text-gray-600">Email: <a href="mailto:gdatrasporti@libero.it" class="text-blue-600">gdatrasporti@libero.it</a></p>
+<p class="text-sm text-gray-600">Sede: Via Cancello, 194, Maddaloni (CE) 81024</p>
+
+
+        
+        <div class="mt-4">
+          <h5 class="font-semibold">Orari</h5>
+          <p class="text-sm text-gray-600">Lun–Ven: 08:00–20:00</p>
+           <p class="text-sm text-gray-600">Sab: 08:00–13:00</p>
+        </div>
+      </div>
+      <div class="p-6 rounded-lg bg-white card">
+        <form id="contactForm" novalidate>
+          <div class="grid gap-3">
+            <input required name="name" class="p-3 border rounded" placeholder="Nome e Cognome" />
+            <input required name="company" class="p-3 border rounded" placeholder="Azienda (opzionale)" />
+            <input required type="email" name="email" class="p-3 border rounded" placeholder="Email" />
+            <input required name="phone" class="p-3 border rounded" placeholder="Telefono" />
+            <textarea required name="message" class="p-3 border rounded" rows="4" placeholder="Messaggio / Richiesta"></textarea>
+            <div class="flex items-center gap-3">
+              <button type="submit" class="px-4 py-2 bg-blue-600 text-white rounded-md">Invia richiesta</button>
+              <span id="formMsg" class="text-sm text-green-600 hidden">Messaggio inviato (demo)</span>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-white py-6">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div>
+        <div class="font-bold">GDA s.r.l.</div>
+        <div class="text-sm text-gray-400">© <span id="year"></span> Tutti i diritti riservati.</div>
+      </div>
+      <div class="text-sm text-gray-400">Privacy • Termini • Cookie</div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    document.getElementById('nav-toggle').addEventListener('click', function(){
+      var m = document.getElementById('mobile-menu');
+      m.classList.toggle('hidden');
+    });
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Simple form demo
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      document.getElementById('formMsg').classList.remove('hidden');
+      setTimeout(()=>{document.getElementById('formMsg').classList.add('hidden')},3000);
+    });
+  </script>
+</body>
+</html>
